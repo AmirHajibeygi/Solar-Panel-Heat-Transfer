@@ -1,5 +1,10 @@
 # Multilayer Solar-Panel Geometry and Heat-Transfer Study
 
+**HEAT TRANSFER · SOLAR ENERGY**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 ## Project objective
 
 This project develops a conceptual solar-panel assembly in COMSOL and illustrates the steps from geometry construction to a steady-state heat-transfer calculation. The purpose is to practice creating a multilayer engineering geometry, assigning materials, selecting mesh regions, and examining a temperature field under an imposed heat flux. The project is a numerical modeling exercise; it does not report electrical photovoltaic performance or experimental validation.
