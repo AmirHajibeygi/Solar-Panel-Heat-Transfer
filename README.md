@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="Solar12.PNG" alt="Reported simulated temperature field for the panel model." width="680">
+
+<sub>Reported simulated temperature field for the panel model.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How does a multilayer panel geometry respond to an imposed heat flux? |
+| **Method** | Construct and mesh the assembly and examine steady-state heat transfer in COMSOL. |
+| **Result and scope** | The supplied figures show the geometry, mesh and temperature field; the model file and complete settings are not included. |
+
+**Contents:** [Project objective](#project-objective) · [Geometry and construction](#geometry-and-construction) · [Material assignment and mesh](#material-assignment-and-mesh) · [Heat-transfer example](#heat-transfer-example) · [Repository contents and reproducibility](#repository-contents-and-reproducibility)
+
+**Related projects:** [variable-area fin analysis](https://github.com/AmirHajibeygi/Variable-Area-Fin-Numerical-Analysis)
+
+---
+
 ## Project objective
 
 This project develops a conceptual solar-panel assembly in COMSOL and illustrates the steps from geometry construction to a steady-state heat-transfer calculation. The purpose is to practice creating a multilayer engineering geometry, assigning materials, selecting mesh regions, and examining a temperature field under an imposed heat flux. The project is a numerical modeling exercise; it does not report electrical photovoltaic performance or experimental validation.
